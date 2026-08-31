@@ -1,0 +1,7 @@
+# Python-зависимости проекта
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
